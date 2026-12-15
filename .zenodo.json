@@ -1,0 +1,36 @@
+{
+  "title": "Scalar Magnitudes",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [
+    {
+      "name": "Kinetic, Alex"
+    }
+  ],
+  "description": "<p>Scalar Magnitudes are invariant quantities that conserve their value and form under transformations of translation and rotation, or changes between coordinate systems (Cartesian, polar, spherical, etc.).</p>\n<p>Web in English: <a href='https://akinetic.github.io/scalar-magnitudes/'>https://akinetic.github.io/scalar-magnitudes/</a></p>\n<p>PDF in English: <a href='https://akinetic.github.io/scalar-magnitudes/paper.pdf'>https://akinetic.github.io/scalar-magnitudes/paper.pdf</a></p>\n<p>Web in Spanish: <a href='https://akinetic.github.io/scalar-magnitudes/es/'>https://akinetic.github.io/scalar-magnitudes/es/</a></p>\n<p>PDF in Spanish: <a href='https://akinetic.github.io/scalar-magnitudes/es/trabajo.pdf'>https://akinetic.github.io/scalar-magnitudes/es/trabajo.pdf</a></p>",
+  "access_right": "open",
+  "license": "MIT",
+  "language": "eng",
+  "keywords": [
+    "scalar invariance",
+    "invariance principles",
+    "classical mechanics",
+    "analytical mechanics",
+    "newtonian mechanics",
+    "mathematical physics",
+    "kinematics",
+    "vectorial kinematics",
+    "vector calculus",
+    "tensor algebra",
+    "triple product",
+    "coordinate transformations",
+    "reference frames",
+    "relative motion",
+    "relativity",
+    "euler lagrange",
+    "differential equations",
+    "algebraic proof",
+    "physics theories",
+    "physics education"
+  ]
+}
